@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "595285820277",
+    "project_id": "musicapp-f69e2",
+    "storage_bucket": "musicapp-f69e2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:595285820277:android:fe8ba8954e527d7349493c",
+        "android_client_info": {
+          "package_name": "com.example.musicapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "595285820277-71brfrl9dijv7bp39153iloruck4ls6t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOO-8M7CB25LnXcTtvP-mxGAEJoU6lvJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "595285820277-71brfrl9dijv7bp39153iloruck4ls6t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

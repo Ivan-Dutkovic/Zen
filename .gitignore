@@ -1,0 +1,10 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+.pub/
+build/
+.vscode/
+.idea/
+*.iml
+.env
+*.log
